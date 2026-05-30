@@ -1,0 +1,510 @@
+:root {
+    --primary-color: #213D34;
+    --secondary-color: #D9EF78;
+    --section-color: #F1F2ED;
+    --section2-color:#ffff;
+    --bg-cust: #edeae4;
+}
+
+body {
+    background-color: var(--section-color);
+    margin: 0;
+    font-family: 'Montserrat';
+    font-size: 20px;
+}
+
+.text-p {
+    color: var(--primary-color);
+}
+
+header {
+    background-color: var(--section-color);
+    padding: 0 32px;
+}
+
+.navbar {
+    background-color: var(--section-color) !important;
+    color: var(--primary-color) !important;
+}
+
+.navbar-nav .nav-link {
+    color: var(--primary-color);
+    font-size: 15px;
+    font-weight: 400;
+    padding: 6px 20px;
+    letter-spacing: 0.01em;
+    transition: color 0.2s ease;
+}
+
+.btn-start {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 8px 22px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+}
+.hero-section {
+    background-color: var(--section-color);
+    padding: 60px 48px 0 48px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 24px;
+    margin: 0 16px;
+    min-height: 580px;
+}
+.curve{
+    position: absolute;
+    right: 0;
+    height: 200px;
+    width: 600px;
+    overflow: visible;
+}
+.demo-section{
+    position: relative;
+}
+.demo-section .curve{
+    position: absolute;
+    right: -10;
+    top: -100px;
+}
+.benefits{
+    position: relative;
+}
+.healthy{
+    position: relative;
+}
+.curve-1{
+    position: absolute;
+    left: 0;
+    height: 200px;
+    width: 600px;
+    top: -100px;
+
+}
+.hero-content {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 44px;
+    font-weight: 700;
+    color: var(--primary-color);
+    line-height: 1.2;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.hero-subtitle {
+    font-size: 16px;
+    color: var(--primary-color);
+    margin-bottom: 28px;
+}
+
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.btn-demo {
+    border: 1.5px solid var(--primary-color);
+    color: var(--primary-color);
+    background: transparent;
+    border-radius: 50px;
+    padding: 10px 28px;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.btn-demo:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.btn-hero-start {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 50px;
+    padding: 10px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+.float-icon {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    z-index: 3;
+}
+
+.float-basket {
+    top: 55px;
+    left: 180px;
+}
+
+.float-cherry {
+    top: 55px;
+    right: 260px;
+}
+
+.float-carrot {
+    top: 100px;
+    left: 250px;
+}
+
+.float-bread {
+    top: 130px;
+    right: 400px;
+}
+
+.hero-cards {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 12px;
+    position: relative;
+    z-index: 2;
+}
+
+.hcard {
+    border-radius: 20px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.hcard-stat-left {
+    background: #fff;
+    width: 180px;
+    padding: 20px;
+    display: flex;
+    align-self: flex-start;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 290px;
+    top: 20px;
+    border-radius: 20px;
+}
+
+.hcard-stat-left .stat-img {
+    border-radius: 14px;
+    overflow: hidden;
+    height: 160px;
+}
+
+.hcard-stat-left .stat-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hcard-food-tall {
+    width: 160px;
+    height: 310px;
+}
+
+.hcard-food-tall img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.hcard-users {
+    background-color: var(--primary-color);
+    width: 200px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+    padding: 20px;
+}
+
+.users-num {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--secondary-color);
+    line-height: 1;
+}
+
+.users-label {
+    font-size: 14px;
+    color: var(--secondary-color);
+    margin: 6px 0 0;
+    opacity: 0.85;
+}
+
+.hcard-stat-right {
+    background: #fff;
+    width: 180px;
+    height: 290px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.hcard-stat-right img {
+    width: 100%;
+    height: 55%;
+    object-fit: cover;
+}
+
+.hcard-stat-right .stat-text {
+    padding: 14px 16px;
+}
+
+.hcard-plant {
+    width: 160px;
+    height: 310px;
+    align-self: flex-start;
+}
+
+.hcard-plant img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.sec-2{
+    background-color: var(--section2-color);
+}
+.sec-1{
+    background-color: var(--section-color);
+}
+.pill-border{
+    border-color: var(--primary-color) !important;
+}
+.w-images {
+    position: relative;
+    height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.w-img {
+    position: absolute;
+    width: 340px;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 24px;
+}
+
+.w-img-1 {
+    transform: rotate(-6deg) translateX(-60px);
+    z-index: 1;
+    overflow: visible;
+}
+
+.w-img-2 {
+    transform: rotate(-2deg) translateX(20px);
+    z-index: 2;
+    overflow: visible;
+}
+
+.w-img-3 {
+    transform: rotate(4deg) translateX(100px);
+    z-index: 3;
+    overflow: visible;
+}
+.bg-sec{
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+.bg-prm{
+    background-color: var(--primary-color);
+    color: var(--section-color);
+}
+.sec-t{
+    color: var(--secondary-color);
+}
+.benefit-content .rounded-pill{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: medium;
+}
+.btn-learn-more{
+    border-radius: 20px;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+.explore-more{
+    background-image: url('../images/benefit/recipe.png');
+    object-fit: cover;
+    height: 90%;
+}
+.dark-card{
+    background-color: var(--primary-color);
+    color: var(--section-color);
+}
+
+/* Remove blue background when expanded */
+.accordion-button:not(.collapsed) {
+  background-color: transparent !important;
+  color: #000 !important;
+}
+
+/* Remove blue focus ring */
+.accordion-button:focus {
+  box-shadow: none !important;
+  border-color: transparent !important;
+}
+.accordion-item:has(.accordion-button:not(.collapsed)) {
+  background-color: var(--section-color) !important;
+}
+.accordion-header{
+    max-lines: 2;
+}
+.custom-hr {
+  border: none;
+  height: 2px;
+  background-color: var(--primary-color); /* green */
+}
+/* Pricing overlap fix */
+.pricing .content .d-flex {
+    align-items: center;
+    position: relative;
+}
+
+/* Side image — pull it over the first card */
+.pricing .content .col-1 {
+    position: relative;
+    z-index: 0;
+    margin-right: -40px; /* negative margin creates the overlap */
+    flex-shrink: 0;
+}
+
+.pricing .content .col-1 img {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* All cards sit above the image */
+.pricing .content .col-3 {
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+}
+
+/* Featured (middle) card pops higher */
+.pricing .content .col-3.bg-sec {
+    z-index: 2;
+    transform: scale(1.04);
+}
+
+.custom-hr {
+    border-top: 1px solid rgba(33, 61, 52, 0.25);
+    margin: 16px 0;
+}
+
+
+.carousel-container {
+  position: relative;
+  width: 400px;
+  height: 500px;
+  perspective: 1000px;
+}
+
+.carousel-container .carousel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-container .carousel .card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* border: solid 3px #171a21; */
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+  opacity: 0;
+  z-index: 0;
+}
+
+.carousel-container .carousel .card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+/* Main states */
+.carousel-container .carousel .card1.active {
+  opacity: 1;
+  transform: translateX(0) scale(1);
+  z-index: 5;
+}
+
+.carousel-container .carousel .card1.prev1 {
+  opacity: 1;
+  transform: translateX(-75%) scale(0.9);
+  z-index: 4;
+}
+
+.carousel-container .carousel .card1.next1 {
+  opacity: 1;
+  transform: translateX(75%) scale(0.9);
+  z-index: 4;
+}
+
+.carousel-container .card1.prev2 {
+  opacity: 1;
+  transform: translateX(-95%) scale(0.8);
+  z-index: 3;
+}
+
+.carousel-container .card1.next2 {
+  opacity: 1;
+  transform: translateX(95%) scale(0.8);
+  z-index: 3;
+}
+
+.carousel-container .btn-car {
+  position: absolute;
+  top: 50%;
+  width: 50px;
+  height: 50px;
+  transform: translateY(-90%);
+  background: rgba(255, 255, 255, 0.8);
+  border: solid 1px #171a21;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  transition: background 0.3s;
+}
+
+.carousel-container .btn-car:hover {
+  background: white;
+}
+
+.carousel-container .prev {
+  left: -95%;
+}
+
+.carousel-container .next {
+  right: -95%;
+}

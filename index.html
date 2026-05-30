@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIChefMate</title>
+    <link rel="stylesheet" href="./assets/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/extra/bootstrap-icons-1.13.1/bootstrap-icons.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="container-fluid px-3">
+            <nav class="navbar navbar-expand-lg py-3">
+
+
+                <a class="navbar-brand" href="#">
+                    <img src="./assets/images/logo/Logo.png" height="36px" alt="AIChefMate Logo">
+                </a>
+
+                <button class="navbar-toggler border-0 " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-between" id="mainNav">
+
+                    <ul class="navbar-nav mx-auto gap-3">
+                        <li class="nav-item">
+                            <a class="nav-link " href="#">Recipes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Customer Support</a>
+                        </li>
+                    </ul>
+
+                    <div class="nav-auth">
+                        <a href="#" class="text-p px-3 text-decoration-none">Log In</a>
+                        <a href="#" class="btn-start">Start For Free</a>
+                    </div>
+
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- HERO SECTION -->
+    <section class="hero-section pb-5 ">
+        <div class="hero-content container">
+            <div class="float-icon float-basket">
+                <img src="./assets/images/logo/basket.png" alt="">
+            </div>
+            <div class="float-icon float-cherry">
+                <img src="./assets/images/logo/cherry.png" alt="">
+            </div>
+            <div class="float-icon float-carrot">
+                <img src="./assets/images/logo/carrot.png" alt="">
+            </div>
+            <div class="float-icon float-bread">
+                <img src="./assets/images/logo/bread.png" alt="">
+            </div>
+
+            <h1 class="hero-title">Elevate Your Mealtime with<br>AI-Powered Personalization</h1>
+            <p class="hero-subtitle">Effortless Planning, Healthier Eating</p>
+
+        </div>
+
+        <div class="hero-cards mb-5 ">
+
+            <!-- Card 1: 95% stat + image -->
+            <div class="hcard hcard-stat-left mt-0">
+                <div class="stat-text">
+                    <span class="display-6 fw-semibold">95%</span>
+                    <p>Improved Eating Habits</p>
+                </div>
+                <div class="stat-img">
+                    <img src="./assets/images/hero/img1.png" alt="Green bag">
+                </div>
+            </div>
+
+            <!-- Card 2: Food photo tall -->
+            <div class="hcard hcard-food-tall mt-4">
+                <img src="./assets/images/hero/img2.png" class="" alt="Food bowl">
+            </div>
+
+            <!-- Card 3: Center column — CTA buttons + dark stat card -->
+            <div class="hcard-center-col text-center">
+                <div class="hero-btns" style="flex-direction: column;">
+                    <a href="#" class="btn-demo">Try Our Demo</a>
+                    <a href="#" class="btn-hero-start">Start For Free</a>
+                </div>
+                <div class="hcard hcard-users">
+                    <span class="users-num">30 000 +</span>
+                    <p class="users-label">Happy Users</p>
+                </div>
+            </div>
+
+            <!-- Card 4: 25% stat + image -->
+            <div class="hcard hcard-stat-right">
+                <img src="./assets/images/hero/img3.png" class="p-2 rounded-3  flex-fill" alt="Groceries">
+                <div class="stat-text pt-2">
+                    <span class="display-6 fw-semibold">25%</span>
+                    <p class="stat-label">Saved on Groceries</p>
+                </div>
+            </div>
+
+            <!-- Card 5: Tall plant photo -->
+            <div class="hcard hcard-plant">
+                <img src="./assets/images/hero/img4.png" alt="Plant">
+            </div>
+
+        </div>
+    </section>
+    <!-- Demo Section -->
+    <section class="demo-section text-p sec-2 py-5 ">
+        
+        <div class="d-inline-block curve rounded-start-pill  sec-1  float-end overflow-x-visible" >
+        </div>
+        <div class="container-fluid ps-5 pt-5 overflow-hidden">
+            
+            <div class="demo-title d-flex">
+                <h2 class="d-inline-block py-2 px-2 fw-semibold"> Demo </h2>
+                <span class="display-5 fw-medium"> / </span>
+                <p class="lh-1 py-2 px-3">See how it works your personalized <br> meal planning journey </p>
+            </div>
+            <div class="rounded-start-pill border border-1 pill-border border-end-0 w-100 my-5 ps-4">
+                <div class="demo-content my-4">
+                    <div class="row ">
+                        <div class="col-6 ">
+                            <div class="rounded-pill border border-1 pill-border ms-0 ">
+
+                                <div class="rounded-pill p-4 border-3 border-black ">
+                                    <img src="./assets/images/demo/img1.png" class="object-fit-cover w-100" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3 mx-4 mt-5">
+                            <p class="display-5 text-end lh-1">Every Meal is <br> a chance to <br>nourish your <br> body
+                                ,
+                                inspire <br>your mind <br>and feed <br>your soul.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section class="how-it-works sec-1 py-5  text-p">
+        <div class="container ">
+            <div class="work-title d-flex">
+                <h2 class="d-inline-block py-2 px-2 fw-semibold"> How it works </h2>
+                <span class="display-5 fw-medium"> / </span>
+                <p class="lh-1 py-2 px-3">Step into the world with hassle-free meal <br>planning with our easy 3-step
+                    process</p>
+            </div>
+            <div class="work-content row my-5 justify-content-between justify-content-md-center row-gap-5 align-items-center">
+                <div class="col-lg-4 col-md-5 px-3  h-100">
+                    <p class=" display-6 py-2 px-2 fw-semibold"> 01 </p>
+                    <p class="fs-2 fw-medium">Personalize your profile</p>
+                    <p>
+                        Begin by creating your profile. Tell us about your <br> dietary preferences, nutritional goals,
+                        and <br> budget. Our AI technology tailors every meal <br> plan to fit your unique needs.
+                    </p>
+                    <div class="d-flex ">
+                        <img src="./assets/images/how-it-works/btn1.png" class="mx-3" width="50px" alt="">
+                        <img src="./assets/images/how-it-works/btn2.png" class=" mx-3" width="50px" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-10">
+                    <div class="w-images">
+                        <img src="./assets/images/how-it-works/pic1.png" class="w-img w-img-1" alt="">
+                        <img src="./assets/images/how-it-works/pic2.png" class="w-img w-img-2" alt="">
+                        <img src="./assets/images/how-it-works/img3.png" class="w-img w-img-3" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits sec-2 py-5 text-p">
+        
+        <div class="d-inline-block curve-1 rounded-end-pill  sec-1  float-end overflow-x-visible" >
+        </div>
+        <div class="container mt-5 pt-5">
+            <div class="benefit-title d-flex">
+                <h2 class="d-inline-block py-2 px-2 fw-semibold">Benefits</h2>
+                <span class="display-5 fw-medium"> / </span>
+                <p class="lh-1 py-2 px-3">
+                    Get meal plans tailored to your unique <br>dietary needs, preferences, and goals, <br>ensuring a
+                    balanced and enjoyable diet.
+                </p>
+            </div>
+            <div class="benefit-content my-5 py-3">
+                <div class="row align-items-start row-gap-3 justify-content-center">
+                    <div class="col-lg-3 col-md-4 col-sm-6 justify-content-center ">
+                        <div class="mx-3">
+                            <div class="rounded-pill  bg-sec border-0  ">
+                                <div class="py-5 w-75  justify-content-center mx-auto">
+                                    <div class="title ">
+                                        <p class="fs-3 flex-wrap ">Personalized Nutrition</p>
+                                    </div>
+                                    <div>
+                                        <p>
+                                            Get meal plans tailored to your unique dietary needs, preferences, and
+                                            goals, ensuring a balanced and enjoyable diet.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class=" border-0  ">
+                                <div class="py-5 w-75  justify-content-center mx-auto">
+                                    <div class="title ">
+                                        <p class="fs-3 flex-wrap ">Cost Effective Shoppiing</p>
+                                    </div>
+                                    <div>
+                                        <p>
+                                            Reduce food waste and save money with efficient grocery shopping lists that
+                                            align perfectly with your meal plans.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6 start-0  my-0">
+                        <div class="mx-3">
+                            <div class="border-0  ">
+                                <img src="./assets/images/benefit/pic1.png" class="object-fit-cover w-100" alt="">
+                            </div>
+                            <div class=" border-0  ">
+                                <div class="py-5 w-75  justify-content-center mx-auto">
+                                    <div class="title ">
+                                        <p class="fs-3 flex-wrap ">Seamless Grocery Delivery</p>
+                                    </div>
+                                    <div>
+                                        <p>
+                                            Enjoy the convenience of having all your meal ingredients delivered right to
+                                            your doorstep through our local grocery store partnerships.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6 justify-content-center ">
+                        <div class="mx-3">
+
+                            <div class=" border-0  ">
+                                <div class="py-5 w-75  justify-content-center mx-auto">
+                                    <div class="title ">
+                                        <p class="fs-3 flex-wrap ">Time-Saving Convenience</p>
+                                    </div>
+                                    <div>
+                                        <p>
+                                            Say goodbye to meal planning stress. Our AI-driven platform simplifies your
+                                            weekly meal preparation, saving you valuable time.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rounded-pill  bg-prm border-0  ">
+                                <div class="py-5 w-75  justify-content-center mx-auto">
+                                    <div class="title ">
+                                        <p class="fs-3 flex-wrap sec-t">Community Support</p>
+                                    </div>
+                                    <div>
+                                        <p>
+                                            Join a community of like-minded individuals, share experiences, recipes, and
+                                            tips, and get motivated on your journey to healthier eating.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6 justify-content-center">
+                        <div class="mx-3">
+                            <div class="rounded-pill  sec-1 border-0  ">
+                                <div class="py-5 w-75  justify-content-center mx-auto">
+                                    <div class="title ">
+                                        <p class="fs-3 flex-wrap ">Healthier Eating Habits</p>
+                                    </div>
+                                    <div>
+                                        <p>
+                                            Easily adopt a healthier lifestyle with nutrient-rich meal plans and
+                                            educational content on nutrition and wellness.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class=" border-0  my-4">
+                                <img src="./assets/images/benefit/img2.png" class="object-fit-cover w-100" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Recipe -->
+    <section class="recipe sec-2 py-5 text-p">
+        <div class="container">
+            <div class="recipe-title d-flex">
+                <h2 class="d-inline-block py-2 px-2 fw-semibold">Recipes</h2>
+                <span class="display-5 fw-medium"> / </span>
+                <p class="lh-1 py-2 px-3">
+                    Recipes crafted by AI, personalized to <br> perfectly align with your unique dietary <br> needs and
+                    flavor preferences
+                </p>
+            </div>
+            <div class="recipe-content my-5 py-3 row align-content-center row-gap-3">
+                <div class="col-lg-6 col-sm-12">
+                    <div class=" pill-border border border-2  rounded-5 px-3 py-2 my-4">
+                        <div class="d-flex m-4">
+                            <div>
+                                <p class="fs-3 lh-2">
+                                    Savory Quinoa and Roasted Vegetable Bowl
+                                </p>
+                                <button class="btn-learn-more px-3 py-2 mt-5"> Learn More <i
+                                        class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                            <div>
+                                <img src="./assets/images/recipe/img1.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" bg-sec border border-2  rounded-pill px-2 py-2  my-4">
+                        <div class="d-flex m-4">
+                            <div class="ms-0">
+                                <img src="./assets/images/recipe/img2.png" alt="">
+                            </div>
+                            <div class="ps-3">
+                                <p class="fs-3 lh-2">
+                                    Herb-Infused Grilled <br> Chicken with Seasonal <br>Greens
+                                </p>
+                                <button class="btn-learn-more px-3 py-2 mt-2"> Learn More <i
+                                        class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="sec-1 border-0 rounded-5 px-3 py-2 my-4">
+                        <div class="d-flex m-4 justify-content-between">
+                            <div>
+                                <p class="fs-3 lh-2">
+                                    Mediterranean Lentil and <br> Kale Salad
+                                </p>
+                                <button class="btn-learn-more px-3 py-2 mt-5"> Learn More
+                                    <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                            <div>
+                                <img src="./assets/images/recipe/img3.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-lg-6 col-sm-12">
+                    <div class=" rounded-5 explore-more object-fit-cover  my-5 ">
+                        <div class=" d-inline-block rounded-5 align-items-center">
+                            <div
+                                class="d-flex rounded-end-circle sec-2 px-3 py-2  rounded-end-pill align-content-center">
+                                <p class="sec-2 pe-2 fs-5 pt-2">
+                                    Explore More
+                                </p>
+                                <button class=" rounded-pill border-1 mt-2 mb-2 sec-2">
+                                    <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials sec-2 py-5 text-p">
+        <div class="container">
+            <div class="testimonials-title d-flex">
+                <h2 class="d-inline-block py-2 px-2 fw-semibold">Testimonials</h2>
+                <span class="display-5 fw-medium"> / </span>
+                <p class="lh-1 py-2 px-3">
+                    Real stories from satisfied users: see <br> how our platform changes lives
+                </p>
+            </div>
+            <div class="content">
+                <div class="row text-p justify-content-center">
+                    <div class="col-lg-3 col-md-5 col-6">
+                        <div class="mx-3 my-5 h-75">
+                            <div class=" card sec-1 border-0 rounded-5 px-3 py-2 my-4 h-100">
+                                <p class="p-3 pb-0 mb-0">
+                                    Since using AIChefMate, I've rediscovered my love for cooking! The meal plans are
+                                    easy and delicious. It's been a game-changer for my busy lifestyle.
+                                </p>
+                                <p class="display-5 fst-italic fw-bold text-end px-4 lh-1">"</p>
+                                <div class="d-flex ">
+                                    <img src="./assets/images/person/p1.png" class="mx-3 mb-3" width="40px" alt="">
+                                    <p class="fs-6 my-2">Emily R.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-5 col-6">
+                        <div class="mx-3 my-5 h-75">
+                            <div class=" card dark-card border-0 rounded-5 px-3 py-2 my-4 h-100">
+                                <p class="p-3 pb-0 mb-0">
+                                    I never knew healthy eating could be this simple and satisfying. Thanks to
+                                    AIChefMate, my family enjoys diverse, nutritious meals every day.
+                                </p>
+                                <p class="display-5 fst-italic fw-bold text-end px-4 lh-1 sec-t">"</p>
+                                <div class="d-flex ">
+                                    <img src="./assets/images/person/p1.png" class="mx-3 mb-3" width="40px" alt="">
+                                    <p class="fs-6 my-2">Emily R.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-5 col-6">
+                        <div class="mx-3 my-5 h-75">
+                            <div class=" card sec-1 border-0 rounded-5 px-3 py-2 my-4 h-100">
+                                <p class="p-3 pb-0 mb-0">
+                                    The grocery savings have been incredible! Plus, every meal feels tailored just for
+                                    me. I'm eating better and feeling great. A big thumbs up!
+                                </p>
+                                <p class="display-5 fst-italic fw-bold text-end px-4 lh-1">"</p>
+                                <div class="d-flex ">
+                                    <img src="./assets/images/person/p1.png" class="mx-3 mb-3" width="40px" alt="">
+                                    <p class="fs-6 my-2">Emily R.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-5 col-6">
+                        <div class="mx-3 my-5 h-75">
+                            <div class=" card sec-1 border-0 rounded-5 px-3 py-2 my-4 h-100">
+                                <p class="p-3 pb-0 mb-0">
+                                    Switching to AIChefMate has been a revelation for my meal prep routine. The
+                                    AI-generated plans are spot-on with my tastes and nutritional needs, making healthy
+                                    eating effortless and enjoyable.
+                                </p>
+                                <p class="display-5 fst-italic fw-bold text-end px-4 lh-1">"</p>
+                                <div class="d-flex ">
+                                    <img src="./assets/images/person/p1.png" class="mx-3 mb-3" width="40px" alt="">
+                                    <p class="fs-6 my-2">Emily R.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing sec-2 py-5 text-p">
+        <div class="container">
+            <div class="pricing-title d-flex">
+                <h2 class="d-inline-block py-2 px-2 fw-semibold">Pricing</h2>
+                <span class="display-5 fw-medium"> / </span>
+                <p class="lh-1 py-2 px-3">
+                    Find your perfect plan: tailored <br> pricing for every need
+                </p>
+            </div>
+            <div class="content mb-5">
+                <div class="d-flex pb-5 flex-wrap row-gap-3 row justify-content-center justify-content-md-evenly">
+                    <div class="col-lg-1 p-crad1 z-0 d-lg-flex d-md-none me-0">
+                        <img src="./assets/images/price/img1.png" class=" rounded-5 rounded-end-0 object-fit-cover w-100"
+                            height="500px" alt="">
+                    </div>
+                    <div class="col-lg-3 p-card2 col-sm-5  bg-white pill-border border border-2 rounded-5 py-3 text-center">
+                        <div class="mx-4 px-2 ">
+                            <p class="fs-2">Free Plan</p>
+                            <p class="fs-2 fw-semibold">$ 0</p>
+                            <p>per month</p>
+                            <ul class="text-start">
+                                <li>Basic AI meal Planning</li>
+                                <li>limited Recipe access</li>
+                                <li>Manual Grocery list creation</li>
+                            </ul>
+                            <div class="custom-hr my-4"></div>
+                            <div class="text-start px-2">
+                                <p><span class="fw-semibold">Best for :</span>those who want to explore the platform's
+                                    basic functionalities</p>
+                            </div>
+
+                            <div>
+                                <button class="rounded-5 pill-border text-p px-3 py-2 bg-white ">Get Started For
+                                    Free</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 p-card3  col-sm-5 pill-border border border-2 rounded-5 py-3 text-center bg-sec">
+                        <div class="mx-4 px-2 ">
+                            <p class="fs-2">Standard Plan</p>
+                            <p class="fs-2 fw-semibold">$9.99</p>
+                            <p>per month</p>
+                            <ul class="text-start">
+                                <li>Comprehensive AI meal Planning</li>
+                                <li>Full Recipe library access</li>
+                                <li>Automated Grocery lists</li>
+                                <li>Grocery delivery Intregation</li>
+                            </ul>
+                            <div class="custom-hr my-4"></div>
+                            <div class="text-start px-2">
+                                <p><span class="fw-semibold">Best for :</span>individuals or families
+                                    looking for full meal planning support and convinience</p>
+                            </div>
+
+                            <div>
+                                <button class="rounded-5 pill-border text-p px-3 py-2 bg-prm ">Get Started For
+                                    Free</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3  p-card-4 col-sm-5 pill-border border border-2 rounded-5 py-3 text-center">
+                        <div class="mx-4 px-2 ">
+                            <p class="fs-2">Premium Plan</p>
+                            <p class="fs-2 fw-semibold">$19.99</p>
+                            <p>per month</p>
+                            <ul class="text-start">
+                                <li>All Standard Features</li>
+                                <li>Exclusive Gourmet Recipes</li>
+                                <li>Nutritional Consultations</li>
+                                <li>Advanced Customization Options</li>
+                            </ul>
+                            <div class="custom-hr my-4"></div>
+                            <div class="text-start px-2">
+                                <p><span class="fw-semibold">Best for :</span>
+                                    Users seeking a premium culinary experience with added personalization ans expert
+                                    guidance
+                                </p>
+                            </div>
+
+                            <div>
+                                <button class="rounded-5 pill-border text-p px-3 py-2 bg-white ">Get Started For
+                                    Free</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-1 p-crad1 d-lg-flex d-md-none">
+                        <img src="./assets/images/price/img1.png" class=" rounded-5 rounded-start-0 border-2 object-fit-cover"
+                            height="500px" alt="">
+                    </div>
+                    <!-- -------------- -->
+                </div>
+                <!-- <div class=" d-flex justify-content-center align-items-center 100vh mx-auto">
+                    <div class="carousel-container ">
+                        <div class="carousel">
+                            <div class="card1">
+
+                                <div class="col-  pill-border border border-2 rounded-5 py-3 text-center">
+                                    <div class="mx-4 px-4 ">
+                                        <p class="fs-2">Free Plan</p>
+                                        <p class="fs-2 fw-semibold">$ 0</p>
+                                        <p>per month</p>
+                                        <ul class="text-start">
+                                            <li>Basic AI meal Planning</li>
+                                            <li>limited Recipe access</li>
+                                            <li>Manual Grocery list creation</li>
+                                        </ul>
+                                        <div class="custom-hr my-4"></div>
+                                        <div class="text-start px-2">
+                                            <p><span class="fw-semibold">Best for :</span>those who want to explore the
+                                                platform's
+                                                basic functionalities</p>
+                                        </div>
+
+                                        <div>
+                                            <button class="rounded-5 pill-border text-p px-3 py-2 bg-white ">Get Started
+                                                For
+                                                Free</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card1">
+                                <img src="https://picsum.photos/id/1016/600/400" alt="">
+                            </div>
+                            <div class="card1">
+                                <img src="https://picsum.photos/id/1018/600/400" alt="">
+                            </div>
+                            <div class="card1">
+                                <img src="https://picsum.photos/id/1020/600/400" alt="">
+                            </div>
+                            <div class="card1">
+                                <img src="https://picsum.photos/id/1024/600/400" alt="">
+                            </div>
+                        </div>
+
+                        <button class="btn-car prev">&#10094;</button>
+
+                        <button class="btn-car next">&#10095;</button>
+                    </div>
+                     </div> -->
+                    <!-- -------------- -->
+               
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Healthy Insights -->
+    <section class="healthy sec-1 py-5 text-p  mb-5">
+        
+        <div class="d-inline-block curve-1 rounded-end-pill  sec-1  float-end overflow-hidden" >
+        </div>
+        <div class="container pt-5 pb-5 ">
+            <div class="pricing-healthy d-flex">
+                <h2 class="d-inline-block py-2 px-2 fw-semibold">Healthy Insights</h2>
+                <span class="display-5 fw-medium"> / </span>
+                <p class="lh-1 py-2 px-3">
+                    Latest News, Expert Blogs, and <br> Nutritional Learning
+                </p>
+            </div>
+            <div class="content">
+                <div class=" row row-gap-3 mt-5 pt-3 justify-content-center">
+                    <div class="col-lg-4 col-sm-6 col-10">
+                        <div class="div card mx-3 sec-2 rounded-4 p-4 border-0">
+                            <img src="./assets/images/healthy/img1.png" alt="">
+                            <div class="my-3">
+                                <p class="fs-2 lh-1">Mastering Meal Prep: Time-Saving Tips for Busy Weekdays</p>
+                                <a href="#">
+                                    <button class="fs-5 rounded-5 px-3 border-0 bg-sec mt-3 py-2">Read Article <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 col-10">
+                        <div class="div card mx-3 sec-2 rounded-4 p-4 border-0">
+                            <img src="./assets/images/healthy/img2.png" alt="">
+                            <div class="my-3">
+                                <p class="fs-2 lh-1">
+                                    The Power of Plant-Based: Benefits Beyond the Plate
+                                </p>
+                                <a href="#">
+                                    <button class="fs-5 rounded-5 px-3 border-0 bg-sec py-2 mt-3">Read Article <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 col-10">
+                        <div class="div card mx-3 sec-2 rounded-4 p-4 border-0">
+                            <img src="./assets/images/healthy/img3.png" alt="">
+                            <div class="my-3">
+                                <p class="fs-2 lh-1">
+                                    Balancing Nutrients: A Guide to a Well-Rounded Diet
+                                </p>
+                                <a href="#">
+                                    <button class="fs-5 rounded-5 px-3 border-0 bg-sec py-2 mt-3">Read Article <i
+                                            class="fa-solid fa-arrow-right"></i></button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section text-p sec-2 py-5 pt-5">
+        <div class="container-fluid ps-5  overflow-hidden">
+            <div class="faq-title d-flex">
+                <h2 class="d-inline-block py-2 px-2 fw-semibold"> Frequently Asked Questions </h2>
+                <span class="display-5 fw-medium"> / </span>
+                <p class="lh-1 py-2 px-3">Meal planning made easy : your <br> questions, answered </p>
+            </div>
+            <div class="faq-content row  justify-content-around">
+
+                
+                    <div class="accordion col-lg-5 mx-3  col-sm-10" id="accordionExample">
+
+                        <div class="accordion-item my-4 rounded-5 border-0 ">
+                            <h2 class="accordion-header ">
+                                <button class="accordion-button rounded-5  fs-5" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse1" aria-expanded="" aria-controls="collapse1">
+                                    How does the AI create personalized meal plans?
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse show">
+                                <div class="accordion-body fs-5 ">
+                                    Our AI system analyzes your dietary preferences, health goals, and budget to curate
+                                    meal plans that are unique to you. It continually learns from your feedback and
+                                    choices to improve its suggestions over time.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item my-4 rounded-5 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button rounded-5 collapsed fs-5" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false"
+                                    aria-controls="collapse2">
+                                    How does the grocery delivery service work?
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse">
+                                <div class="accordion-body fs-5">
+                                    Our AI system analyzes your dietary preferences, health goals, and budget to curate
+                                    meal plans that are unique to you. It continually learns from your feedback and
+                                    choices to improve its suggestions over time.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item my-4 rounded-5 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed rounded-5 fs-5" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false"
+                                    aria-controls="collapse3">
+                                    Are there options for budget-conscious users?
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse">
+                                <div class="accordion-body fs-5">
+                                    Our AI system analyzes your dietary preferences, health goals, and budget to curate
+                                    meal plans that are unique to you. It continually learns from your feedback and
+                                    choices to improve its suggestions over time.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item my-4 rounded-5 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed rounded-5 fs-5" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false"
+                                    aria-controls="collapse4">
+                                    How can I access nutrition education and healthy eating tips?
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse">
+                                <div class="accordion-body fs-5">
+                                    Our AI system analyzes your dietary preferences, health goals, and budget to curate
+                                    meal plans that are unique to you. It continually learns from your feedback and
+                                    choices to improve its suggestions over time.
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="accordion col-lg-5 col-sm-10" id="accordionExample2">
+                        <div class="accordion-item my-4 rounded-5 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button rounded-5  fs-5" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                    Can I integrate special dietary requirements into my meal plan?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse show collapse">
+                                <div class="accordion-body fs-5">
+                                    Absolutely! Our platform is designed to accommodate a range of dietary needs,
+                                    including vegetarian, vegan, gluten-free, and keto options. Just specify your
+                                    requirements in your profile, and your meal plans will be adjusted accordingly.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item my-4 rounded-5 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button rounded-5 collapsed fs-5" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                                    aria-controls="collapseTwo">
+                                    How does the platform accommodate allergies and food sensitivities?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse">
+                                <div class="accordion-body fs-5">
+                                    Our AI system analyzes your dietary preferences, health goals, and budget to curate
+                                    meal plans that are unique to you. It continually learns from your feedback and
+                                    choices to improve its suggestions over time.
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item my-4 rounded-5 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button rounded-5 collapsed fs-5" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+                                    aria-controls="collapseThree">
+                                    Can I adjust my meal plans after they've been created?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse">
+                                <div class="accordion-body fs-5">
+                                    Our AI system analyzes your dietary preferences, health goals, and budget to curate
+                                    meal plans that are unique to you. It continually learns from your feedback and
+                                    choices to improve its suggestions over time.
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item my-4 rounded-5 border-0">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed rounded-5 fs-5" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false"
+                                    aria-controls="collapsefour">
+                                    What makes your AI-driven meal planning different from other meal planning services?
+                                </button>
+                            </h2>
+                            <div id="collapsefour" class="accordion-collapse collapse">
+                                <div class="accordion-body fs-5">
+                                    Our AI system analyzes your dietary preferences, health goals, and budget to curate
+                                    meal plans that are unique to you. It continually learns from your feedback and
+                                    choices to improve its suggestions over time.
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            
+                <div class="col-6"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Need Assistance -->
+    <section class="assistance-section text-p sec-2 py-5">
+        <div class="container-fluid ps-5  overflow-hidden">
+            <div class="asst-title d-flex">
+                <h2 class="d-inline-block py-2 px-2 fw-semibold"> Need Assistance ? </h2>
+                <span class="display-5 fw-medium"> / </span>
+                <p class="lh-1 py-4 px-3">We're here to help</p>
+            </div>
+            <div class="rounded-start-pill border border-1 pill-border border-end-0 w-100 my-5 ps-4">
+                <div class="demo-content my-4">
+                    <div class="row justify-content-between">
+                        <div class="col-6 ">
+                            <div class="rounded-pill border border-1 pill-border ms-0 ">
+
+                                <div class="rounded-pill p-4 border-3 border-black ">
+                                    <img src="./assets/images/demo/pic2.png" class="object-fit-cover w-100" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 mx-4 ">
+                            <p class="display-6 text-start w-75 mt-4">
+                                Have questions or need help with AIChefMate? Our dedicated support team is ready to
+                                assist you. Get the answers and assistance you need to make the most of your meal
+                                planning experience.
+                            </p>
+                            <a href="#">
+                                <button class="fs-4 rounded-5 px-3 border-0 bg-sec mt-3 py-2">Get Support
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-prm sec-t p-5">
+        <div class="container-fluid">
+            <div class="row justify-content-between row-gap-3">
+                <div class="col-lg-6 col-sm-10 row row-gap-3 justify-content-md-start text-md-start justify-content-sm-center text-sm-center">
+                    <div class="col-md-3 col-sm-10  ">
+                        <img src="./assets/images/logo/Logo2.png" alt="">
+                    </div>
+                    <div class="col-md-3 col-sm-5">
+                        <div class="mb-4">
+                            <a href="#" class="sec-t">Recipe</a>
+                        </div>
+                        <div class=" mt-3">
+                            <a href="#" class="sec-t">Blog</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-5">
+                        <div class="mb-4">
+                            <a href="#" class="sec-t">Customer Support</a>
+                        </div>
+                        <div class=" mt-3">
+                            <a href="#" class="sec-t">Your Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-sm-10  row row-gap-3 justify-content-md-start text-md-start justify-content-sm-center text-sm-center ">
+                    <div class="col-md-9 col-sm-12">
+                        <p>
+                            Join us on our journey to make meal planning simple and joyful. Connect with us on social
+                            media, explore our FAQs for quick answers, or drop us a line anytime.
+                        </p>
+                    </div>
+                    <div class="col-md-2 col-sm-10">
+                        <a href="#" class="d-block">
+                            <button class="rounded-5 fs-5 border-0 m-2 mt-0"><i
+                                    class="fa-brands fa-facebook-f"></i></button>
+                        </a>
+                        <a href="" class="d-block ">
+                            <button class="rounded-5 fs-5 border-0 m-2"><i class="fa-brands fa-x-twitter"></i></button>
+                        </a>
+                        <a href="" class="d-block">
+                            <button class="rounded-5 fs-5 border-0 m-2"><i class="fa-brands fa-tiktok"></i></button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <p class="bg-prm">
+                    <i class="fa-regular fa-copyright"></i>
+                    <span> 2064 AIChefMate . All rights reserved |
+                        <a href="#" class="bg-prm">Privacy Policy</a> | <a href="#" class="bg-prm"> Terms of
+                            Use</a></span>
+                </p>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="./assets/js/bootstrap.bundle.js"></script>
+
+    <script>
+        const cards = document.querySelectorAll(".card1");
+        const prevBtn = document.querySelector(".prev");
+        const nextBtn = document.querySelector(".next");
+        let index = 0;
+
+        function updateCarousel() {
+            cards.forEach((card) => (card.className = "card1"));
+            const total = cards.length;
+            const prev2 = (index - 2 + total) % total;
+            const prev1 = (index - 1 + total) % total;
+            const next1 = (index + 1) % total;
+            const next2 = (index + 2) % total;
+            cards[index].classList.add("active");
+            cards[prev1].classList.add("prev1");
+            cards[next1].classList.add("next1");
+            cards[prev2].classList.add("prev2");
+            cards[next2].classList.add("next2");
+        }
+
+        function nextCard() {
+            index = (index + 1) % cards.length;
+            updateCarousel();
+        }
+
+        function prevCard() {
+            index = (index - 1 + cards.length) % cards.length;
+            updateCarousel();
+        }
+        prevBtn.addEventListener("click", prevCard);
+        nextBtn.addEventListener("click", nextCard);
+        updateCarousel();
+
+    </script>
+</body>
+
+</html>
